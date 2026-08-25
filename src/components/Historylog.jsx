@@ -5,7 +5,6 @@ export default function HistoryLog({ historico }) {
     <div className="history">
       <h2>Histórico da Partida</h2>
       <ul>
-        {/* O map percorre a lista de mensagens e cria uma linha <li> para cada uma */}
         {historico.map((mensagem, index) => (
           <li key={index}>{mensagem}</li>
         ))}
